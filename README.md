@@ -84,14 +84,14 @@ AUTH token as password
 This version has no DB and Kurento server, both should be passed via environment
 See below
 ```
-docker build -t apache/openmeetings:min-9.2.0 .
-docker push apache/openmeetings:min-9.2.0
+docker build -t apache/openmeetings:min-9.3.0 .
+docker push apache/openmeetings:min-9.3.0
 ```
 
 ### to build full:
 ```
-docker build -t apache/openmeetings:9.2.0 --build-arg BUILD_TYPE=full .
-docker push apache/openmeetings:9.2.0
+docker build -t apache/openmeetings:9.3.0 --build-arg BUILD_TYPE=full .
+docker push apache/openmeetings:9.3.0
 ```
 
 ### to run (full) OM (locally built):
